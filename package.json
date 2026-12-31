@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Nuestro Universo 2027 para Sonia — con deseos persistentes en Netlify Blobs",
+  "description": "Nuestro Universo 2027 para Sonia — con deseos persistentes en Turso (tabla deseos_sonia) y fallback en Netlify Blobs",
   "dependencies": {
     "@netlify/blobs": "^8.0.0"
   }
